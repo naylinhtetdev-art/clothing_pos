@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "89466812871",
+    "project_id": "clothing-pos-3f90d",
+    "storage_bucket": "clothing-pos-3f90d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:89466812871:android:147fa9560e436a688f41e2",
+        "android_client_info": {
+          "package_name": "com.example.clothing_pos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgEVPD-saD5u4Xe59Z24jZ6VgG7AfaFq8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
