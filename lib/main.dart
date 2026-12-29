@@ -5,6 +5,8 @@ import 'package:provider/provider.dart';
 
 import 'firebase_options.dart';
 import 'providers/auth_provider.dart';
+import 'providers/cart_provider.dart';
+import 'providers/product_provider.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -23,8 +25,8 @@ class MyApp extends StatelessWidget {
       providers: [
         // Authentication Provider
         ChangeNotifierProvider(create: (_) => AuthProvider()),
-
-        // နောက်ပိုင်း Provider တွေကို ဒီမှာ ထပ်ထည့်ပါ
+        ChangeNotifierProvider(create: (_) => ProductProvider()),
+        ChangeNotifierProvider(create: (_) => CartProvider()),
       ],
       child: const MaterialApp(
         debugShowCheckedModeBanner: false,

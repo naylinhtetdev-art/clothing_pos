@@ -1,3 +1,4 @@
+import 'package:clothing_pos/screen/create_profile_screen.dart';
 import 'package:clothing_pos/screen/home_screen.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
@@ -172,6 +173,35 @@ class _LoginScreenState extends State<LoginScreen> {
                             )
                           : const Text('LOGIN'),
                     ),
+                  ),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Text(
+                        'Don\'t have an account? ',
+                        style: TextStyle(color: Colors.grey.shade600),
+                      ),
+
+                      TextButton(
+                        onPressed: _isLoading
+                            ? null
+                            : () {
+                                Navigator.push(
+                                  context,
+                                  MaterialPageRoute(
+                                    builder: (_) => const CreateProfileScreen(),
+                                  ),
+                                );
+                              },
+                        child: const Text(
+                          'Sign up',
+                          style: TextStyle(
+                            color: Color.fromARGB(255, 114, 43, 221),
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
                 ],
               ),
